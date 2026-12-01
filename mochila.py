@@ -1,5 +1,5 @@
 from functools import cache
-
+ 
 
 def ingenua(pesos, valores, capacidad):
     def resolver(cantidad, libre):

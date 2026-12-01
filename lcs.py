@@ -1,6 +1,6 @@
 from functools import cache
 
-
+ 
 def ingenua(primera, segunda):
     def resolver(filas, columnas):
         if filas == 0 or columnas == 0:

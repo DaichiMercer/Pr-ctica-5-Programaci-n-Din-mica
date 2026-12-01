@@ -1,5 +1,5 @@
 from functools import cache
-
+ 
  
 def ingenua(primera, segunda):
     def resolver(filas, columnas):

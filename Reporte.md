@@ -2,7 +2,7 @@
 
 **Análisis y Diseño de Algoritmos**
 
-Las 12 implementaciones alcanzaron el óptimo esperado en los 24 casos de prueba. Para reproducir el experimento, desde la carpeta del repositorio ejecuta `python pruebas.py` con Python 3.9 o posterior. Cada módulo exporta las funciones `ingenua`, `memoizacion` y `tabulacion`.
+Para ejecutar, desde la carpeta del repositorio ejecutar `python pruebas.py` con Python 3.9 o posterior. Cada módulo exporta las funciones `ingenua`, `memoizacion` y `tabulacion`.
 
 ## Problemas y optimalidad
 
